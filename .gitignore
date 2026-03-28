@@ -1,0 +1,15 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+.capacitor/
+
+# C++ / Compilación
+*.o
+servidor_entrenamiento
+build/
+.vscode/
+
+# Seguridad (IMPORTANTE)
+.env
+api_keys.txt
